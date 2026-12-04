@@ -1,0 +1,1 @@
+2026/12/03 00:08:47 [ERROR]:Failed to set tag invalid:key=value: [GameLiftError: ErrorType={29}, ErrorName={Validation exception.}, ErrorMessage={tag key contains invalid characters. Only alphanumerics, underscores, minuses, periods, and slashes are allowed (no colons)}]
