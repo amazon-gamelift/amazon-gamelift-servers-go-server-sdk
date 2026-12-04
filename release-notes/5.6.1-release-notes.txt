@@ -1,0 +1,4 @@
+- Includes security improvements to the Dockerfile for the OpenTelemetry collector container used to publish telemetry metrics.
+- Updates dependencies to newer versions.
+- Updates the minimum required Go version to 1.26.
+- Updates the CloudWatch Logs permissions in the OpenTelemetry collector CloudFormation template to include log group ARNs.

@@ -36,14 +36,14 @@ func GetEnvIntOrDefault(key string, defValue int, l log.ILogger) int {
 	if !ok {
 		return defValue
 	}
-	n, err := strconv.ParseInt(value, 10, 64)
+	n, err := strconv.Atoi(value)
 	if err != nil {
 		if l != nil {
 			l.Warnf("Error %s when try parse int in %s", err.Error(), value)
 		}
 		return defValue
 	}
-	return int(n)
+	return n
 }
 
 // GetEnvDurationOrDefault - returns environment variable by key or the default duration value otherwise
