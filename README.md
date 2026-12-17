@@ -3,6 +3,8 @@
 ## Documentation
 You can find the official Amazon GameLift Servers documentation [here](https://docs.aws.amazon.com/gamelift/).
 
+**Amazon Web Services China Regions:** Use the [Amazon GameLift Servers console](https://console.amazonaws.cn/gamelift) and the [Amazon GameLift Servers Developer Guide](https://docs.amazonaws.cn/en_us/gameliftservers/latest/developerguide/). See [Amazon GameLift Servers in Amazon Web Services China](https://docs.amazonaws.cn/en_us/aws/latest/userguide/gamelift.html) for the differences from other Amazon Web Services Regions.
+
 ## Minimum requirements:
  * [Go 1.26 or newer](https://golang.org/dl/)
  * [Make](https://www.gnu.org/software/make/) utility and [Docker](https://www.docker.com/) to run tests and linter
@@ -25,6 +27,18 @@ You can find the official Amazon GameLift Servers documentation [here](https://d
     go mod tidy
     ```
     This will set up the proper local dependencies.
+
+### Amazon Web Services China Regions
+Download `GameLift-Go-ServerSDK-<version>.zip` from Amazon S3 at `https://gamelift-server-sdk-release.s3.cn-north-1.amazonaws.com.cn/go/GameLift-Go-ServerSDK-<version>.zip`, and unzip it. Use the path of the unzipped folder in the `replace` directive.
+
+Before you run `go mod tidy`, set a Go module proxy that is reachable from China:
+```shell
+go env -w GOPROXY='https://goproxy.cn,direct'
+```
+If `go mod tidy` fails with a proxy error, use `|` instead of `,`. With `|`, Go falls back to `direct` after any proxy error, not only when the module is not found:
+```shell
+go env -w GOPROXY='https://goproxy.cn|direct'
+```
 
 ### Example code
 ```golang
@@ -125,6 +139,8 @@ func main() {
 ## Metrics
 
 This SDK enables the feature to collect and ship telemetry metrics from your game servers hosted on Amazon GameLift Servers to
-AWS services for monitoring and observability. For detailed setup and usage instructions, see [METRICS.md](./telemetry-metrics/METRICS.md).
+Amazon Web Services services for monitoring and observability. For detailed setup and usage instructions, see [METRICS.md](./telemetry-metrics/METRICS.md).
+
+> **Amazon Web Services China Regions:** See [Amazon Web Services China Regions](./telemetry-metrics/METRICS.md#amazon-web-services-china-regions) in `METRICS.md`.
 
 ![Telemetry Metrics on Amazon Grafana Dashboard](./telemetry-metrics/telemetry_metrics.png)

@@ -26,7 +26,7 @@ type GameSession struct {
 	// A unique identifier for the fleet that the game session is running on.
 	FleetID string `json:"FleetId"`
 	// The fleet location where the game session is running. This value might specify the fleet's home Region or a remote location.
-	// Location is expressed as an AWS Region code such as us-west-2.
+	// Location is expressed as an Amazon Web Services Region code such as us-west-2.
 	Location string `json:"Location"`
 	// The maximum number of players that can be connected simultaneously to the game session.
 	// Valid Range: Minimum value of 0.

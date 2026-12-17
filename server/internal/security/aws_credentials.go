@@ -5,7 +5,7 @@
 
 package security
 
-// Holds the AWS credentials.
+// Holds the Amazon Web Services credentials.
 type AwsCredentials struct {
 	AccessKey    string `json:"AccessKeyId"`
 	SecretKey    string `json:"SecretAccessKey"`

@@ -13,7 +13,7 @@ import (
 	"github.com/amazon-gamelift/amazon-gamelift-servers-go-server-sdk/v5/server/internal/transport"
 )
 
-// ContainerCredentialsFetcher fetches AWS credentials for the container.
+// ContainerCredentialsFetcher fetches Amazon Web Services credentials for the container.
 type ContainerCredentialsFetcher struct {
 	httpClient transport.HttpClient
 }
