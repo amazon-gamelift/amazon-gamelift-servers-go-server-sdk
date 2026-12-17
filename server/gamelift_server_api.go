@@ -335,7 +335,7 @@ func DescribePlayerSessions(req request.DescribePlayerSessionsRequest) (result.D
 
 // StartMatchBackfill - sends a request to find new players for open slots in a game session created with FlexMatch.
 //
-//	See also the AWS SDK action https://docs.aws.amazon.com/gamelift/latest/apireference/API_StartMatchBackfill.html.
+//	See also the Amazon Web Services SDK action https://docs.aws.amazon.com/gamelift/latest/apireference/API_StartMatchBackfill.html.
 //	With this action, request.StartMatchBackfillRequest can be
 //	initiated by a game server process that is hosting the game session. Learn more about the FlexMatch backfill feature.
 //	See: "https://docs.aws.amazon.com/gamelift/latest/flexmatchguide/match-backfill.html">
@@ -426,16 +426,16 @@ func ListContainersNetworkInfo() (result.ListContainersNetworkInfoResult, error)
 }
 
 // GetFleetRoleCredentials - retrieves the service role credentials you created to extend permissions to
-// your other AWS services to Amazon GameLift Servers. These credentials allow your game server to
-// use your AWS resources. For more information, see
+// your other Amazon Web Services services to Amazon GameLift Servers. These credentials allow your game server to
+// use your Amazon Web Services resources. For more information, see
 // https://docs.aws.amazon.com/gamelift/latest/developerguide/setting-up-role.html
 //
 // Returns result.GetFleetRoleCredentialsResult - an object that contains the following:
 //   - AssumedRoleUserArn - The Amazon Resource Name (ARN) of the user that the service role belongs to.
 //   - AssumedRoleID - The ID of the user that the service role belongs to.
-//   - AccessKeyId - The access key ID used to authenticate and provide access to your AWS resources.
+//   - AccessKeyId - The access key ID used to authenticate and provide access to your Amazon Web Services resources.
 //   - SecretAccessKey - The secret access key ID used for authentication.
-//   - SessionToken - A token used to identify the current active session interacting with your AWS resources.
+//   - SessionToken - A token used to identify the current active session interacting with your Amazon Web Services resources.
 //   - Expiration - The amount of time until your session credentials expire.
 //
 // request.GetFleetRoleCredentialsRequest - object identifying the Amazon Resource Name of the role you are requesting the credentials of.
