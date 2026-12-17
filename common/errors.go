@@ -47,7 +47,7 @@ const (
 	ProcessReadyFailed
 	// SdkVersionDetectionFailed - SDK version detection failed.
 	SdkVersionDetectionFailed
-	// ServiceCallFailed - A call to an AWS service has failed.
+	// ServiceCallFailed - A call to an Amazon Web Services service has failed.
 	ServiceCallFailed
 	// UnexpectedPlayerSession - An unregistered player session was encountered by the server.
 	UnexpectedPlayerSession
@@ -172,7 +172,7 @@ var errorMessages = map[GameLiftErrorType]errorDescription{
 	},
 	ServiceCallFailed: {
 		name:    "Service call failed.",
-		message: "The call to an AWS service has failed. See the root cause error for more information.",
+		message: "The call to an Amazon Web Services service has failed. See the root cause error for more information.",
 	},
 	UnexpectedPlayerSession: {
 		name: "Unexpected player session.",

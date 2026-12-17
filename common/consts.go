@@ -57,7 +57,7 @@ const (
 	SdkLanguageKey              = "sdkLanguage"
 	PidKey                      = "pID"
 	SdkVersionKey               = "sdkVersion"
-	SdkVersion                  = "5.6.1"
+	SdkVersion                  = "5.6.2"
 	AuthTokenKey                = "Authorization"
 	ComputeIDKey                = "ComputeId"
 	FleetIDKey                  = "FleetId"
